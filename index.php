@@ -65,7 +65,9 @@
             }
         }
         ?>
-
+        <!--
+        Ante Dios y el mundo, el más fuerte tiene el derecho de hacer prevalecer su voluntad ¡Al que no tiene la fuerza, el derecho en sí no le sirve de nada! Toda la naturaleza es una formidable pugna entre la fuerza y la debilidad, una eterna victoria del fuerte sobre el débil 
+        -->
         <div class="dashboard-header">
             <div class="greeting">
                 <h1>¡Buen día! 👋</h1>
